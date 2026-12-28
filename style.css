@@ -1,3 +1,226 @@
+/* Lexia Full Stack Developer Portfolio Styles */
+/* Global Styles for INDEX.html */
+body {
+        background-color: #ffd6f369;
+        font-family: 'syncopate', sans-serif;
+        font-size: 1rem;
+        padding: 0%;
+    }
+    p {
+        font-size: 1.13rem;
+        font-family: 'syncopate', sans-serif;
+        color:#8c6c75;
+        padding-right: 10%;
+        padding-left: 5%;
+        
+    }
+    div {
+        font-size: 1rem;
+        font-family: 'syncopate', sans-serif;
+        color:#8c6c75;
+    }
+    
+div.flex-container {
+    display: flex;
+    flex-direction: row;
+    padding: 5%;
+
+}
+div.flex-container > div {
+margin: 1rem;
+}
+
+div.flex-container {
+    flex-direction: column;
+}
+
+ul.nav-bar {
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom right,#d5c1febf, #ffd6f3c3 );
+    display: block;
+    padding: 0.88rem 1rem;
+    
+    
+}
+
+ul.nav-bar li a{
+    display: block;
+    text-align:center;
+    padding: 3rem 5rem;
+    font-size: 1.7rem;
+    text-decoration: none;
+    color: #8c6c75;
+
+}
+ul.nav-bar li a:hover:not(.active) {
+    opacity: 0.5;
+    
+}
+ul.nav-bar li a:active {
+    background-color: #8c6c75;
+}
+.letter {
+    word-spacing: 35%;
+    letter-spacing: 2;
+    line-height: 180%;
+    display: block;
+}
+.center-about {
+    padding-top: 0%;
+    padding-left: 25%;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+body {
+        background-color: #ffd6f369;
+        font-family: 'syncopate', sans-serif;
+        font-size: 1rem;
+        padding: 5%;
+        
+
+    }
+    p {
+        font-size: 1.13rcap;
+        font-family: 'syncopate', sans-serif;
+        color:#210c2b;
+        padding-right: 10%;
+        padding-left: 5%;
+    }
+    div {
+        text-align: center;
+        font-size: 1rem;
+        color:#8c6c75;
+
+    }
+    
+    ul.nav-bar {
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom right,#d5c1febf, #ffd6f3c3 );
+    display: block;
+    padding: 0.88rem 1rem;
+    
+}
+ul.nav-bar li a{
+    display: block;
+    text-align:center;
+    padding: 0.88rem 1rem;
+    font-size: 1.7rem;
+    text-decoration: none;
+    color: #8c6c75;
+}
+ul.nav-bar li a:hover:not(.active) {
+opacity: 0.5;
+
+}
+ul.nav-bar li a:active {
+    background-color: #8c6c75;
+}
+.center-about {
+    padding-top: 2%;
+    padding-left: 0%;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+}
+@media screen and (max-width:600px) {
+body {
+        background-color: #ffd6f369;
+        font-family: 'syncopate', sans-serif;
+        font-size: 1rem;
+        padding: 2%;
+        
+
+
+    }
+    p {
+        font-size: 1rem;
+        font-family: 'syncopate', sans-serif;
+        color:#8c6c75;
+        padding-right: 10%;
+        padding-left: 5%;
+        
+    }
+    div {
+        font-size: 1rem;
+        font-family: 'syncopate', sans-serif;
+        color:#8c6c75;
+    }
+    
+    
+    
+div.flex-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0%;
+    margin: 0%;
+    position: relative;
+    justify-content: center;
+
+}
+div.flex-container > div {
+margin: 0%;
+}
+    div.flex-container {
+    flex-direction: column;
+}
+ul.nav-bar {
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom right,#d5c1febf, #ffd6f3c3 );
+    display: flex;
+    padding:  0.88rem 1rem;
+}
+
+ul.nav-bar li a{
+    display: block;
+    text-align:center;
+    padding: .55rem;
+    text-decoration: none;
+    color: #8c6c75;
+
+}
+ul.nav-bar li a:hover:not(.active) {
+    opacity: 0.5;
+    
+}
+ul.nav-bar li a:active {
+    background-color: #8c6c75;
+}
+.letter {
+    word-spacing: 35%;
+    letter-spacing: 2;
+    line-height: 180%;
+    display: block;
+}
+.center-about {
+    padding-top: 0%;
+    padding-bottom: 0%; 
+    padding-left: 15%;
+    justify-content: center;
+    margin: 0%;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+}
 .syncopate-regular {
 font-family: 'Syncopate', sans-serif;
 font-weight: 400;
