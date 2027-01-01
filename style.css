@@ -6,7 +6,7 @@ body {
         font-size: 1rem;
         padding: 0%;
     }
-    p {
+p {
         font-size: 1.13rem;
         font-family: 'syncopate', sans-serif;
         color:#8c6c75;
@@ -14,12 +14,13 @@ body {
         padding-left: 5%;
         
     }
-    div {
+div {
         font-size: 1rem;
         font-family: 'syncopate', sans-serif;
         color:#8c6c75;
     }
-    
+
+
 div.flex-container {
     display: flex;
     flex-direction: row;
@@ -78,6 +79,12 @@ ul.nav-bar li a:active {
     width: 100%;
     height: auto;
 }
+
+/* Carousel Styling /*
+
+
+
+
 /* Responsive Styles for Smaller screens */
 @media (max-width: 1024px) {
 body {
